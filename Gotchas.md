@@ -31,7 +31,7 @@ run bash -c "exit 3"
 assert_status 3
 ```
 
-See [Testing non-zero exit codes](Testing-non-zero-exit-codes).
+See [Testing non-zero exit codes](Recipes#testing-non-zero-exit-codes).
 
 ### Aliases do not expand
 

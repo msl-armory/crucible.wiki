@@ -4,7 +4,7 @@
 
 *Another weapon from the MSL Armory.*
 
-Crucible is a single-file bash test runner. One script, no install step, no DSL — your tests are plain bash functions in `*_test.sh` files. Drop [`crucible.sh`](https://github.com/marklauter/crucible/blob/main/crucible.sh) into a repo, name a function `test_something`, and run it.
+Crucible is a single-file bash test runner. One script, no install step, no DSL — your tests are plain bash functions in `*_test.sh` files. Drop the script into a repo, name a function `test_something`, and run it.
 
 ```bash
 bash crucible.sh tests/
@@ -14,7 +14,7 @@ bash crucible.sh tests/
 
 - New here? Start with [Installation](Installation), then walk through [Your first test](Your-first-test).
 - Writing tests now and need a signature? Jump into [Assertions](Assertions) or [The run helper](The-run-helper).
-- Need a pattern for a specific scenario? Browse the recipes: [Testing a CLI tool](Testing-a-CLI-tool), [Asserting on stderr](Asserting-on-stderr), [Skipping on missing dependencies](Skipping-on-missing-dependencies), [Testing non-zero exit codes](Testing-non-zero-exit-codes), [Fixtures and PROJECT_ROOT](Fixtures-and-PROJECT_ROOT).
+- Need a pattern for a specific scenario? Browse [Recipes](Recipes).
 
 ## Why not bats
 

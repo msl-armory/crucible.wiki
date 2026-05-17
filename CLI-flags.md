@@ -89,8 +89,3 @@ crucible: unknown flag: --whatever
 
 - [Exit codes](Exit-codes) — what each numeric code from crucible means.
 - [Environment variables](Environment-variables) — `PROJECT_ROOT`, `NO_COLOR`, `CRUCIBLE_ASCII`.
-
-## Source
-
-- Flag parser: [`crucible.sh:598-635`](https://github.com/marklauter/crucible/blob/main/crucible.sh#L598-L635)
-- Help text: [`crucible.sh:558-591`](https://github.com/marklauter/crucible/blob/main/crucible.sh#L558-L591)

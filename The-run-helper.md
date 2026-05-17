@@ -66,7 +66,7 @@ These assertions read from the variables `run` populated. They must be called af
 | `assert_output_match <regex>` | |
 | `assert_output_empty` | |
 
-`assert_output_*` is for cases where you don't care which stream produced the text. When you do care, reach for `assert_stdout_*` or `assert_stderr_*` — see [Asserting on stderr](Asserting-on-stderr).
+`assert_output_*` is for cases where you don't care which stream produced the text. When you do care, reach for `assert_stdout_*` or `assert_stderr_*` — see [Asserting on stderr](Recipes#asserting-on-stderr).
 
 ### Per-line indexing
 
@@ -108,13 +108,8 @@ No need to add diagnostic `echo`s. The same dump fires on `assert_status` / `ass
   ```bash
   run bash -c 'echo foo | grep f'
   ```
-- `run exit N` kills the test — `exit` is a builtin and runs in the test subshell, terminating it before assertions execute. Use `run bash -c "exit $N"` instead. See [Testing non-zero exit codes](Testing-non-zero-exit-codes).
+- `run exit N` kills the test — `exit` is a builtin and runs in the test subshell, terminating it before assertions execute. Use `run bash -c "exit $N"` instead. See [Testing non-zero exit codes](Recipes#testing-non-zero-exit-codes).
 - Aliases do not expand (bash disables alias expansion in non-interactive shells).
 - NUL bytes are dropped — bash command substitution discards NUL bytes. To test a tool emitting binary data, redirect the tool's output to a file and inspect the file directly.
 
 More edge cases — including nested `run` and `lines` for stderr — live in [Gotchas](Gotchas).
-
-## Source
-
-- `run` implementation: [`crucible.sh:119-152`](https://github.com/marklauter/crucible/blob/main/crucible.sh#L119-L152)
-- Run-aware assertions: [`crucible.sh:337-434`](https://github.com/marklauter/crucible/blob/main/crucible.sh#L337-L434)

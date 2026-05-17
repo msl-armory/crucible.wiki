@@ -45,9 +45,3 @@ test_unreachable_branch() {
 ```
 
 Equivalent to `return 1` with a labeled failure header. Use it when you want the failure message to read as a deliberate "this should not happen" rather than as a failed assertion.
-
-## Source
-
-- `skip` implementation: [`crucible.sh:218-227`](https://github.com/marklauter/crucible/blob/main/crucible.sh#L218-L227)
-- `fail` implementation: [`crucible.sh:229-232`](https://github.com/marklauter/crucible/blob/main/crucible.sh#L229-L232)
-- The exit-77 handling in the runner: [`crucible.sh:539-546`](https://github.com/marklauter/crucible/blob/main/crucible.sh#L539-L546)

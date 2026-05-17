@@ -9,25 +9,49 @@ curl -fsSL -o crucible.sh https://raw.githubusercontent.com/marklauter/crucible/
 chmod +x crucible.sh
 ```
 
-Commit `crucible.sh` alongside your code. Now anyone who clones the repo has the test runner without an install step.
+Commit the script alongside your code. Now anyone who clones the repo has the test runner without an install step.
 
-## Check your bash version
+If you prefer not to vendor, you can put it on your `PATH` instead — `/usr/local/bin/crucible.sh` is a common spot. Either way, the runner is just one file you copy in.
 
-Crucible uses bash 4+ idioms (`mapfile`, `[[ =~ ]]`, `declare -F`). Most Linux distributions ship bash 5; macOS still ships bash 3.2 by default, so on macOS install a newer bash via Homebrew (`brew install bash`) and invoke crucible with that:
+## Per-platform bash
 
-```bash
-/opt/homebrew/bin/bash crucible.sh tests/
-```
-
-Confirm what you have:
+Crucible uses bash 4+ idioms (`mapfile`, `[[ =~ ]]`, `declare -F`). Confirm your bash version with:
 
 ```bash
 bash --version
 ```
 
+### Linux
+
+Every modern distribution ships bash 5 as the default shell. No setup needed.
+
+```bash
+bash crucible.sh tests/
+```
+
+### macOS
+
+Apple still ships bash 3.2 as `/bin/bash` for licensing reasons. Install a modern bash via Homebrew and invoke crucible with that interpreter:
+
+```bash
+brew install bash
+/opt/homebrew/bin/bash crucible.sh tests/
+```
+
+On Intel Macs the Homebrew bash lives at `/usr/local/bin/bash` instead.
+
+### Windows
+
+Two paths work:
+
+- **WSL** (Windows Subsystem for Linux) — install a Linux distribution from the Microsoft Store, open its shell, and run `bash crucible.sh tests/` the same way you would on Linux. This is the recommended path for Windows users who do any amount of shell scripting.
+- **Git Bash** — installs alongside Git for Windows and ships bash 4+. Open the Git Bash shell and run `bash crucible.sh tests/`. Note that Git Bash uses `/c/Users/...` style paths internally; this is transparent for most tests.
+
+PowerShell and cmd.exe will not work — crucible needs bash, not a POSIX-flavored Windows shell.
+
 ## Verify the install
 
-From the repo root:
+From your repo root:
 
 ```bash
 bash crucible.sh --version

@@ -87,5 +87,3 @@ test_greet_missing_name_writes_usage() {
 - Learn the discovery rules and command-line flags in [Running tests](Running-tests).
 - See the full assertion catalog in [Assertions](Assertions).
 - Understand `run` in depth in [The run helper](The-run-helper).
-
-There's a more complete worked example in [`examples/greet_test.sh`](https://github.com/marklauter/crucible/blob/main/examples/greet_test.sh) in the source repo.

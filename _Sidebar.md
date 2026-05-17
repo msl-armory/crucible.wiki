@@ -14,10 +14,6 @@
 - [Environment variables](Environment-variables)
 - [Exit codes](Exit-codes)
 - [Gotchas](Gotchas)
+- [Out of scope](Out-of-scope)
 
-**Recipes**
-- [Testing a CLI tool](Testing-a-CLI-tool)
-- [Asserting on stderr](Asserting-on-stderr)
-- [Skipping on missing dependencies](Skipping-on-missing-dependencies)
-- [Testing non-zero exit codes](Testing-non-zero-exit-codes)
-- [Fixtures and PROJECT_ROOT](Fixtures-and-PROJECT_ROOT)
+**[Recipes](Recipes)**

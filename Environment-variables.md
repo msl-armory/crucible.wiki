@@ -26,7 +26,7 @@ You can override `PROJECT_ROOT` by setting it before invoking crucible — for i
 PROJECT_ROOT=/opt/some-other-place bash crucible.sh tests/
 ```
 
-See [Fixtures and PROJECT_ROOT](Fixtures-and-PROJECT_ROOT) for usage patterns.
+See [Fixtures and PROJECT_ROOT](Recipes#fixtures-and-project_root) for usage patterns.
 
 ## `NO_COLOR`
 
@@ -39,9 +39,3 @@ CRUCIBLE_ASCII=1 bash crucible.sh tests/
 ```
 
 Same effect as passing `--ascii`. The env-var form is convenient for setting once in a shell rc file or CI environment.
-
-## Source
-
-- `PROJECT_ROOT` initialization: [`crucible.sh:76-85`](https://github.com/marklauter/crucible/blob/main/crucible.sh#L76-L85)
-- `NO_COLOR` handling: [`crucible.sh:87-97`](https://github.com/marklauter/crucible/blob/main/crucible.sh#L87-L97)
-- `CRUCIBLE_ASCII` handling: [`crucible.sh:99-107`](https://github.com/marklauter/crucible/blob/main/crucible.sh#L99-L107)

@@ -77,7 +77,4 @@ test_config_valid() {
 
 Every assertion's failure message includes the optional `[msg]` argument when supplied. The two block-dumped assertions — `assert_equal` with multi-line operands and `assert_contains` / `assert_not_contains` — also dump the `actual` value indented underneath, so you can see what the test saw without adding diagnostic `echo`s.
 
-## Source
-
-- Basic assertions: [`crucible.sh:236-335`](https://github.com/marklauter/crucible/blob/main/crucible.sh#L236-L335)
-- Run-aware assertions live separately — see [The run helper](The-run-helper).
+Run-aware assertions live separately — see [The run helper](The-run-helper).

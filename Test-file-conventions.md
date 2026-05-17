@@ -84,9 +84,3 @@ teardown() {
 ```
 
 See [Gotchas](Gotchas) for the full list of edge cases.
-
-## Source
-
-- Discovery: [`crucible.sh:438`](https://github.com/marklauter/crucible/blob/main/crucible.sh#L438-L448)
-- Per-test subshell + tmpdir: [`crucible.sh:515-531`](https://github.com/marklauter/crucible/blob/main/crucible.sh#L515-L531)
-- Function reset between files: [`crucible.sh:452-457`](https://github.com/marklauter/crucible/blob/main/crucible.sh#L452-L457)

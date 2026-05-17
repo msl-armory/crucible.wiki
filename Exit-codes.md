@@ -48,9 +48,3 @@ Exit 2 means crucible itself was called wrong:
 - `--filter` matched zero tests — `no tests matched filter: nonexistent`
 
 The zero-match case is the one to know about: it deliberately exits non-zero because a filter that matches nothing in CI is almost always a typo, and crucible would rather you see the failure than silently report "0 passed."
-
-## Source
-
-- Exit logic: [`crucible.sh:698-711`](https://github.com/marklauter/crucible/blob/main/crucible.sh#L698-L711)
-- The zero-match filter check: [`crucible.sh:691-695`](https://github.com/marklauter/crucible/blob/main/crucible.sh#L691-L695)
-- Syntax-check before sourcing: [`crucible.sh:497-505`](https://github.com/marklauter/crucible/blob/main/crucible.sh#L497-L505)
