@@ -1,4 +1,4 @@
-![MSL Armory](https://raw.githubusercontent.com/marklauter/crucible/main/images/msl.armory.small.png "MSL Armory")
+![MSL Armory](https://raw.githubusercontent.com/msl-armory/crucible/main/images/msl.armory.small.png "MSL Armory")
 
 # crucible
 

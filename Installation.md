@@ -5,7 +5,7 @@ Crucible is a single bash script with no dependencies beyond bash 4 or later. In
 The simplest approach — vendor the script directly:
 
 ```bash
-curl -fsSL -o crucible.sh https://raw.githubusercontent.com/marklauter/crucible/main/crucible.sh
+curl -fsSL -o crucible.sh https://raw.githubusercontent.com/msl-armory/crucible/main/crucible.sh
 chmod +x crucible.sh
 ```
 
